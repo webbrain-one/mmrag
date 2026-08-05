@@ -507,7 +507,7 @@ def bedrock_textGen_agent(model_id, prompt, max_tokens, temperature, top_p, top_
         model_kwargs=inference_modifier,
     )
 
-    ## Using Dickduckgo as search engine
+    ## Using DuckDuckGo as search engine
     #wrapper = DuckDuckGoSearchAPIWrapper(region="wt-wt", safesearch='Moderate', time=None, max_results=3)
     #duckduckgo_search = DuckDuckGoSearchRun()
     #duckduckgo_tool = DuckDuckGoSearchResults()
